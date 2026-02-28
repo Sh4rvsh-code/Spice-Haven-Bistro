@@ -1,0 +1,212 @@
+{
+  "categories": [
+    {
+      "id": "appetizers",
+      "name": "Appetizers",
+      "items": [
+        {
+          "id": 1,
+          "name": "Samosa Chaat",
+          "description": "Crispy samosas topped with tangy chutneys, yogurt, and fresh herbs",
+          "price": 750,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 2,
+          "name": "Chicken Tikka",
+          "description": "Tender chicken marinated in yogurt and spices, grilled to perfection",
+          "price": 1080,
+          "category": "non-veg",
+          "image": "https://images.unsplash.com/photo-1562967914-608f82629710?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 3,
+          "name": "Paneer Tikka",
+          "description": "Cottage cheese cubes marinated in spices and grilled",
+          "price": 920,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Main Courses",
+      "items": [
+        {
+          "id": 4,
+          "name": "Butter Chicken",
+          "description": "Creamy tomato-based curry with tender chicken pieces",
+          "price": 1580,
+          "category": "non-veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 5,
+          "name": "Dal Makhani",
+          "description": "Rich and creamy black lentils slow-cooked with butter and cream",
+          "price": 1250,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 6,
+          "name": "Biryani Rice",
+          "description": "Fragrant basmati rice cooked with aromatic spices and choice of protein",
+          "price": 1420,
+          "category": "non-veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 7,
+          "name": "Palak Paneer",
+          "description": "Fresh spinach curry with cottage cheese cubes",
+          "price": 1330,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "items": [
+        {
+          "id": 8,
+          "name": "Gulab Jamun",
+          "description": "Soft milk dumplings in rose-flavored syrup",
+          "price": 580,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 9,
+          "name": "Kulfi",
+          "description": "Traditional Indian ice cream with cardamom and pistachios",
+          "price": 500,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 12,
+          "name": "Ras Malai",
+          "description": "Soft cottage cheese dumplings in sweetened milk with saffron",
+          "price": 670,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 13,
+          "name": "Jalebi",
+          "description": "Crispy spiral-shaped sweets soaked in sugar syrup",
+          "price": 420,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 14,
+          "name": "Kheer",
+          "description": "Creamy rice pudding with cardamom, nuts, and saffron",
+          "price": 500,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 15,
+          "name": "Gajar Halwa",
+          "description": "Warm carrot pudding with milk, ghee, and aromatic spices",
+          "price": 580,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 16,
+          "name": "Kaju Katli",
+          "description": "Diamond-shaped cashew fudge with silver leaf garnish",
+          "price": 750,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "items": [
+        {
+          "id": 10,
+          "name": "Mango Lassi",
+          "description": "Creamy yogurt drink with fresh mango",
+          "price": 420,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 11,
+          "name": "Masala Chai",
+          "description": "Spiced tea with milk and aromatic spices",
+          "price": 330,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 17,
+          "name": "Rose Lassi",
+          "description": "Refreshing yogurt drink flavored with rose water and cardamom",
+          "price": 420,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 18,
+          "name": "Nimbu Pani",
+          "description": "Traditional Indian lemonade with mint and spices",
+          "price": 330,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 19,
+          "name": "Jaljeera",
+          "description": "Spiced cumin water with mint and tamarind",
+          "price": 290,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 20,
+          "name": "Thandai",
+          "description": "Traditional spiced milk drink with almonds and saffron",
+          "price": 500,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 21,
+          "name": "Badam Milk",
+          "description": "Creamy almond milk with cardamom and saffron",
+          "price": 420,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 22,
+          "name": "Coconut Water",
+          "description": "Fresh coconut water served in the shell",
+          "price": 380,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        },
+        {
+          "id": 23,
+          "name": "Kesar Pista Shake",
+          "description": "Saffron and pistachio milkshake with rose petals",
+          "price": 580,
+          "category": "veg",
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+        }
+      ]
+    }
+  ]
+}

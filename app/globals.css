@@ -1,0 +1,157 @@
+/* Fonts will be loaded via Next.js font optimization */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Account for sticky nav height */
+  }
+
+  /* Aurora Background Animation */
+  @keyframes aurora {
+    from {
+      background-position:
+        50% 50%,
+        50% 50%;
+    }
+    to {
+      background-position:
+        350% 50%,
+        350% 50%;
+    }
+  }
+  
+  body {
+    font-family: var(--font-inter), sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-cormorant), serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+  
+  .font-display {
+    font-family: var(--font-playfair), serif;
+    font-weight: 400;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-primary-600 font-medium py-3 px-6 rounded-lg border border-primary-600 transition-colors duration-200;
+  }
+  
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+}
+
+@layer utilities {
+  .parallax {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+  
+  .hero-gradient {
+    background: linear-gradient(135deg, rgba(245, 109, 26, 0.1) 0%, rgba(34, 197, 94, 0.1) 100%);
+  }
+  
+  .glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  }
+  
+  .nav-link-active {
+    position: relative;
+  }
+  
+  .nav-link-active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(1);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  /* ONYX-style premium effects */
+  .premium-glow {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .elegant-border {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .smooth-transition {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Sticky Scroll Menu Styles */
+  .sticky-scroll-container {
+    height: 500vh; /* 5x viewport height for scroll effect */
+  }
+
+  .sticky-content {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .menu-scroll-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Custom scrollbar for menu items */
+  .menu-items-scroll::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .menu-items-scroll::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+
+  .menu-items-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 2px;
+  }
+
+  .menu-items-scroll::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
